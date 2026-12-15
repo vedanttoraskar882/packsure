@@ -216,12 +216,12 @@ export const FOUNDERS: Founder[] = [
     name: "Kaushal Bobade",
     initials: "KB",
     role: "Co-founder, Product, Data and Risk Governance",
-    bio: "Leads product requirements and commercial governance for PackSure AI. Owns evidence controls for the planned E4 Protection Sufficiency Certificate, including protocol sign-off, audit trail, and change control.",
+    bio: "Kaushal leads product requirements and commercial governance. He oversees evidence controls for the planned Protection Sufficiency Certificate (E4), including protocol sign-off, audit trails, and change control.",
     focusAreas: [
       "Product requirements",
       "Commercial governance",
       "E4 evidence controls",
-      "Protocol sign-off & audit trail",
+      "Protocol sign-off & audit trails",
     ],
   },
   {
@@ -229,7 +229,7 @@ export const FOUNDERS: Founder[] = [
     name: "Harshal Jadhav",
     initials: "HJ",
     role: "Co-founder, Customer Operations and Commercial",
-    bio: "Leads onboarding, customer success, and the 3PL partner channel for PackSure AI. Owns the complaint channels that feed E1 silent-damage estimation.",
+    bio: "Harshal leads customer onboarding, customer success, and the 3PL partner channel. He oversees the complaint channels that feed the Silent-Damage Estimator (E1).",
     focusAreas: [
       "Customer onboarding",
       "Customer success",
