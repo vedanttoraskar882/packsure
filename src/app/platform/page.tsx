@@ -38,7 +38,7 @@ export default function PlatformPage() {
               rel="noopener noreferrer"
               className="btn-secondary inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 text-[0.95rem] font-semibold"
             >
-              <span>Open separate prototype</span>
+              <span>Launch Working Prototype</span>
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
             </a>
           ) : null}
@@ -220,7 +220,7 @@ export default function PlatformPage() {
                   rel="noopener noreferrer"
                   className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full border border-white/30 px-6 text-[0.95rem] font-semibold text-white transition-colors hover:bg-white/10"
                 >
-                  <span>Open prototype artifact</span>
+                  <span>Launch Working Prototype</span>
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
               ) : null}

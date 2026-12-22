@@ -101,7 +101,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
                         rel="noopener noreferrer"
                         className="mt-3 inline-flex items-center gap-1.5 text-[0.875rem] font-semibold text-electric hover:text-navy"
                       >
-                        <span>View separate prototype link</span>
+                        <span>Launch Working Prototype</span>
                         <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                       </a>
                     ) : null}

@@ -45,7 +45,7 @@ See `.env.example` for variable names only (no secrets committed):
 | Variable | Purpose |
 | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | Canonical production URL without trailing slash (e.g. `https://packsureai.co.uk`) |
-| `NEXT_PUBLIC_PROTOTYPE_URL` | Optional separate prototype URL; defaults to the owner-supplied artifact URL in `src/lib/site-content.ts` |
+| `NEXT_PUBLIC_PROTOTYPE_URL` | Optional separate prototype URL; defaults to `https://packsure-ai-prototype.vercel.app/` in `src/lib/site-content.ts` |
 | `RESEND_API_KEY` | Optional server-side API key for Resend email delivery |
 | `CONTACT_FROM_EMAIL` | Sender address verified with Resend |
 | `CONTACT_TO_EMAIL` | Production demo enquiry recipient |
@@ -108,5 +108,5 @@ Before enabling live lead collection and switching DNS, the owner should confirm
 2. **Approved Privacy Notice & Terms**: replace the interim `/privacy` notice and confirm whether a Terms page link should be added.
 3. **Verified legal details**: confirm legal entity name, company number, registered office, and ICO registration status (only after checking the [ICO register of fee payers](https://ico.org.uk/about-the-ico/what-we-do/register-of-fee-payers/)).
 4. **Approved photography & founder portraits**: supply approved headshots (neutral initials `KB` / `HJ` are currently shown) and any packaging/fulfilment photography.
-5. **Prototype URL access**: verify whether `https://claude.ai/code/artifact/b9a30ee7-d928-440f-a89f-7d7115d4c4a9` is publicly accessible to prospective customers or requires login (if restricted, clear `NEXT_PUBLIC_PROTOTYPE_URL` or link visitors only to the demo enquiry form).
+5. **Prototype URL access**: verify that `https://packsure-ai-prototype.vercel.app/` remains publicly accessible without login (Vercel Deployment Protection disabled for the prototype deployment).
 6. **Business plan PDF cross-check**: if `PackSure_AI_Business_Plan (4).pdf` is added to a private local folder later, cross-check sections 5, 6, 9, 10, and 12 before handover (do not commit the PDF).

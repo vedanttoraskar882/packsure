@@ -81,10 +81,10 @@ export const SITE_CONFIG = {
     "PackSure AI is building a packaging decision platform for UK online brands and their fulfilment partners. It brings damage evidence and packaging costs together to help teams decide which pack to use for each product and delivery route.",
   publicEmail: "packsureaiuk@outlook.com",
   locale: "en_GB",
-  // Confirmed prototype link supplied by the owner for review; override via NEXT_PUBLIC_PROTOTYPE_URL.
+  // Confirmed prototype URL; override via NEXT_PUBLIC_PROTOTYPE_URL if needed.
   defaultPrototypeUrl:
     process.env.NEXT_PUBLIC_PROTOTYPE_URL?.trim() ||
-    "https://claude.ai/code/artifact/b9a30ee7-d928-440f-a89f-7d7115d4c4a9",
+    "https://packsure-ai-prototype.vercel.app/",
   officialReferences: {
     epr: "https://www.gov.uk/government/collections/extended-producer-responsibility-for-packaging",
     ppt: "https://www.gov.uk/government/collections/plastic-packaging-tax",
