@@ -4,6 +4,7 @@ import {
   ArrowRight,
   CheckCircle2,
   Clock3,
+  ExternalLink,
   FileWarning,
   Layers3,
   Scale,
@@ -61,6 +62,17 @@ export default function HomePage() {
                 >
                   {HOME_CONTENT.secondaryCta.label}
                 </Link>
+                {SITE_CONFIG.defaultPrototypeUrl ? (
+                  <a
+                    href={SITE_CONFIG.defaultPrototypeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-turquoise inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full px-7 text-[0.96875rem] font-semibold"
+                  >
+                    <span>Launch Working Prototype</span>
+                    <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                ) : null}
               </div>
 
               <p className="mt-6 text-[0.875rem] text-ink-muted">
@@ -270,6 +282,17 @@ export default function HomePage() {
               >
                 Planned pricing
               </Link>
+              {SITE_CONFIG.defaultPrototypeUrl ? (
+                <a
+                  href={SITE_CONFIG.defaultPrototypeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full border border-[#19cbd8]/60 bg-white/10 px-6 text-[0.95rem] font-semibold text-white transition-colors hover:bg-white/20"
+                >
+                  <span>Launch Working Prototype</span>
+                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
+                </a>
+              ) : null}
             </div>
           </div>
         </div>
