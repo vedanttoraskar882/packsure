@@ -269,30 +269,21 @@ export default function HomePage() {
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
-              <Link
-                href="/contact"
+              <a
+                href={SITE_CONFIG.defaultPrototypeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn-turquoise inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full px-7 text-[0.96875rem] font-semibold"
               >
-                <span>Book a Demo</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
+                <span>Launch Working Prototype</span>
+                <ExternalLink className="h-4 w-4" aria-hidden="true" />
+              </a>
               <Link
                 href="/pricing"
                 className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-white/30 px-6 text-[0.95rem] font-semibold text-white transition-colors hover:bg-white/10"
               >
                 Planned pricing
               </Link>
-              {SITE_CONFIG.defaultPrototypeUrl ? (
-                <a
-                  href={SITE_CONFIG.defaultPrototypeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-[50px] items-center justify-center gap-2 rounded-full border border-[#19cbd8]/60 bg-white/10 px-6 text-[0.95rem] font-semibold text-white transition-colors hover:bg-white/20"
-                >
-                  <span>Launch Working Prototype</span>
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                </a>
-              ) : null}
             </div>
           </div>
         </div>
